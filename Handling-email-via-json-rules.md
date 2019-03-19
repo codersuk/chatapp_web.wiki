@@ -1,0 +1,2 @@
+Do not push emails back to the platform without encrypting it. You can run a form of SSHA or MD5 to compile and decompile the code back to the browser.
+The emails are usually stored with the JWT use the node package `decode_jwt`
