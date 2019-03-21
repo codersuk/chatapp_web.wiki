@@ -6,4 +6,4 @@ Welcome to the ChatApp Web wiki!
 * [[Messages|Message Table]]
 
 # Join tables (m2m)
-* [[Users to Groups + perm|users2group]]
+* [[Users to Groups + perm|users2group table]]
