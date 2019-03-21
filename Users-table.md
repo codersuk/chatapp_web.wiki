@@ -11,3 +11,6 @@ The table contains the following column:
 * **email** varchar max length of 128 char. Please do not push email via json. See [[handling email via json rules]]
 * **created_at** this is a datetime field which is automatically assigned on creation
 * **updated_at** this is a datetime field which is automatically assigned on creation + update
+
+See other related pages:
+[[users2group table]]
