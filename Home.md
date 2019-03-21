@@ -7,4 +7,4 @@ Welcome to the ChatApp Web wiki!
 
 # Join tables (m2m)
 * [[Users to Groups + perm|users2group table]]
-* [[Channel to Users permission Table| channel_perm_user table
+* [[Channel to Users permission Table| channel_perm_user table]]
