@@ -12,8 +12,9 @@ To join the group you will need to use [[group2users]] join table
 ```
 CREATE TABLE `group` (
   `id` int(11) unsigned NOT NULL AUTO_INCREMENT,
-  `Name` varchar(128) NOT NULL DEFAULT '',
-  `Description` varchar(200) DEFAULT NULL,
+  `name` varchar(128) NOT NULL DEFAULT '',
+  `description` varchar(200) DEFAULT NULL,
+  `hashlink` varchar(128) DEFAULT NULL,
   `created_at` datetime DEFAULT CURRENT_TIMESTAMP,
   `updated_at` datetime DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
   PRIMARY KEY (`id`)
